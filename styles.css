@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+}
+
+body.dark-mode {
+  background: #111;
+  color: #f5f5f5;
+}
+
+.main {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  height: var(--vh);
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.clubs, .spades {
+  color: #000;
+}
+
+body.dark-mode .clubs,
+body.dark-mode .spades {
+  color: #f5f5f5;
+}
+
+.diams, .hearts {
+  color: red;
+}
+
+.suit {
+  min-width: 15px;
+}
+
+.trump-container {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+}
+
+.trump-container #trump-cards,
+.trump-container #trump-suits {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.trump-container #trump-suits {
+  align-items: center;
+}
+
+.main-container {
+  width: 100%;
+}
+
+.main-container h2 {
+  text-align: center;
+}
+
+.main-container .points-summary {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.main-container .points-table {
+  display: flex;
+  justify-content: center;
+}
+
+.main-container .points-table div {
+  font-size: 26px;
+}
+
+.main-container .points-table .points-cards {
+  text-align: right;
+  margin-right: 15px;
+}
+
+.main-container .fail-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-container .fail-summary {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+}
+
+.main-container .fail-summary .fail-cards {
+  font-size: 26px;
+  width: 100%;
+  max-width: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-column-gap: 5px;
+}
+
+.main-container .fail-summary .fail-cards span {
+  text-align: center;
+}
+
+.trump-card {
+  font-size: calc(calc(var(--vh) / 15) * 0.9);
+  height: calc(calc(var(--vh) / 14) - 1px);
+}
+
+.trump-card-with-chip {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 1;
+}
+
+.partner-chip {
+  display: inline-block;
+  font-size: calc(calc(var(--vh) / 15) * 0.3);
+  padding: 0 4px;
+  border-radius: 8px;
+  background: #666;
+  color: #fff;
+  line-height: 1.4;
+}
+
+.theme-toggle {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 1;
+  padding: 8px 12px;
+  border: 1px solid #000;
+  border-radius: 999px;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.theme-toggle svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+body.dark-mode .theme-toggle {
+  border-color: #f5f5f5;
+  background: #222;
+  color: #f5f5f5;
+}

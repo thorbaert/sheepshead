@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sheepshead Cheatsheet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main" id="app-root">
+    <div class="trump-container">
+      <div id="trump-suits" aria-label="Trump suits"></div>
+      <div id="trump-cards" aria-label="Trump card values"></div>
+    </div>
+    <div class="main-container">
+      <div class="point-summary">
+        <h2>Card Point Values</h2>
+        <div class="points-table">
+          <div class="points-cards" id="points-cards"></div>
+          <div class="points-values" id="points-values"></div>
+        </div>
+      </div>
+      <div class="fail-summary">
+        <h2>Fail (Non Trump)</h2>
+        <div class="fail-wrapper">
+          <div class="fail-cards" id="fail-cards"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+  <noscript>Please enable JavaScript to continue using this application.</noscript>
+  <script src="script.js" defer></script>
+</body>
+</html>
