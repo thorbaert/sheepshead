@@ -129,11 +129,16 @@ body.dark-mode .spades {
   line-height: 1.4;
 }
 
-.theme-toggle {
+.fixed-controls {
   position: fixed;
   right: 12px;
   bottom: 12px;
   z-index: 1;
+  display: flex;
+  gap: 8px;
+}
+
+.theme-toggle {
   padding: 8px 12px;
   border: 1px solid #000;
   border-radius: 999px;
@@ -152,5 +157,149 @@ body.dark-mode .spades {
 body.dark-mode .theme-toggle {
   border-color: #f5f5f5;
   background: #222;
+  color: #f5f5f5;
+}
+
+.calc-toggle {
+  padding: 8px 12px;
+  border: 1px solid #000;
+  border-radius: 999px;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.calc-toggle svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+body.dark-mode .calc-toggle {
+  border-color: #f5f5f5;
+  background: #222;
+  color: #f5f5f5;
+}
+
+.calc-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+
+.calc-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.calc-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.calc-panel {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  color: #000;
+  border-radius: 8px;
+  padding: 16px;
+  min-width: 280px;
+  max-width: 90vw;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .calc-panel {
+  background: #222;
+  color: #f5f5f5;
+}
+
+.calc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.calc-title {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.calc-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0 4px;
+  color: inherit;
+  line-height: 1;
+}
+
+.calc-total {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.calc-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.calc-btn {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f5f5f5;
+  color: #000;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.calc-btn:active {
+  background: #ddd;
+}
+
+body.dark-mode .calc-btn {
+  border-color: #555;
+  background: #333;
+  color: #f5f5f5;
+}
+
+body.dark-mode .calc-btn:active {
+  background: #444;
+}
+
+.calc-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.calc-actions button {
+  padding: 6px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f5f5f5;
+  color: #000;
+  cursor: pointer;
+}
+
+body.dark-mode .calc-actions button {
+  border-color: #555;
+  background: #333;
   color: #f5f5f5;
 }
